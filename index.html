@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <!-- Search Box -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+
+        <!-- Loading -->
+
+        <div id="loading" class="loading hidden">
+
+            <div class="loader"></div>
+            <p>Fetching Weather...</p>
+
+        </div>
+
+        <!-- Error -->
+
+        <div id="error" class="error hidden">
+
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <p>City not found!</p>
+
+        </div>
+
+        <!-- Weather Card -->
+
+        <div class="weather-card hidden" id="weatherCard">
+
+            <h2 id="cityName">Hyderabad</h2>
+
+            <h4 id="country">India</h4>
+
+            <img
+                id="weatherIcon"
+                src=""
+                alt="Weather Icon"
+            >
+
+            <h1 id="temperature">30°C</h1>
+
+            <p id="description">Clear Sky</p>
+
+            <div class="details">
+
+                <div class="box">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <h3 id="feelsLike">31°C</h3>
+                    <span>Feels Like</span>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-droplet"></i>
+                    <h3 id="humidity">65%</h3>
+                    <span>Humidity</span>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-wind"></i>
+                    <h3 id="wind">8 km/h</h3>
+                    <span>Wind</span>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h3 id="pressure">1008 hPa</h3>
+                    <span>Pressure</span>
+                </div>
+
+            </div>
+
+            <div class="extra-details">
+
+                <div>
+
+                    <i class="fa-solid fa-sun"></i>
+
+                    <span>Sunrise</span>
+
+                    <h4 id="sunrise">06:05 AM</h4>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-moon"></i>
+
+                    <span>Sunset</span>
+
+                    <h4 id="sunset">06:48 PM</h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
